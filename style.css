@@ -1,0 +1,103 @@
+/* --- ESTILOS GERAIS --- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f6e1c3;
+  color: #3e2f1c;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  animation: fadeIn 0.6s ease-in;
+}
+header {
+  background-color: #d1793d;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 1.8em;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background-color: #f3b270;
+  padding: 10px;
+}
+nav a {
+  color: #3e2f1c;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover,
+nav a.active {
+  color: white;
+}
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fffaf3;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s forwards;
+}
+h2 {
+  color: #d1793d;
+}
+.cta {
+  background-color: #ffb84c;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+.cta:hover {
+  background-color: #f8a42d;
+  transform: scale(1.05);
+}
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 28px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  transition: 0.3s;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  background-color: #20b858;
+}
+.whatsapp-float i {
+  margin-top: 16px;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+footer {
+  background-color: #d1793d;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
